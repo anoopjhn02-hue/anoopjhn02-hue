@@ -4,13 +4,15 @@ I build video streaming apps with **Flutter and Dart** for mobile, web and smart
 
 One question I keep coming back to is **why does the same video play smoothly on one device and fail on another?** That’s where I spend much of my debugging time, tracing the boundary between shared Dart code and platform-specific behavior.
 
-## Featured project
+## Featured project · [Open Research Hub](https://github.com/anoopjhn02-hue/open-research-hub)
 
-### [Open Research Hub](https://github.com/anoopjhn02-hue/open-research-hub)
+[![Open Research Hub — a magnifying glass highlights the word “not” in a research passage.](https://raw.githubusercontent.com/anoopjhn02-hue/open-research-hub/main/assets/research-hub.svg)](https://github.com/anoopjhn02-hue/open-research-hub#try-the-evidence-demo)
 
-A local TypeScript server that connects AI assistants to open-access research through the Model Context Protocol (MCP). Start with a paper, follow its links to datasets and source code, then check which sources actually cite each other.
+**Can a citation say the opposite of the claim it’s attached to?** In the offline demo, a summary says students in shaded rooms reported better concentration. The fictional survey says they did **not**. Try three short cases and decide whether the evidence supports the claim, contradicts it, or leaves the question open.
 
-[Get started](https://github.com/anoopjhn02-hue/open-research-hub#connect-in-one-step) · [Explore guided workflows](https://github.com/anoopjhn02-hue/open-research-hub/blob/f9320f42afd4421843c593c8b88f4911784b91a3/P57-GUIDE.md)
+Open Research Hub is a **public beta** built with TypeScript and the Model Context Protocol (MCP). It runs locally and helps you find open papers, trace their code and datasets, and check claims against source passages.
+
+[Try the evidence demo](https://github.com/anoopjhn02-hue/open-research-hub#try-the-evidence-demo) · [Connect an AI client](https://github.com/anoopjhn02-hue/open-research-hub#connect-in-one-step) · [Browse workflows](https://github.com/anoopjhn02-hue/open-research-hub/blob/main/P57-GUIDE.md)
 
 ## Independent experiments
 
